@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="background_title_rival_sovereigns" src="https://github.com/user-attachments/assets/171ff902-1819-477f-b6d9-edf9ecfe535a" />
 # Rust & Regicide: Classic Edition
 
 An industrial horror chess game created by Shawn Colee / Signal Bleed.
