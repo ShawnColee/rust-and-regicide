@@ -6,7 +6,7 @@ Two rival sovereigns. Two opposing armies. One battlefield.
 
 ## [Download v1.0.0 for Windows x64](https://github.com/ShawnColee/rust-and-regicide/releases/download/v1.0.0/Rust_and_Regicide_Classic_Edition_v1.0.0_Windows_x64.zip)
 
-Free to download and play · 264.42 MB · [Release notes and checksums](https://github.com/ShawnColee/rust-and-regicide/releases/tag/v1.0.0)
+Free to download and play · 264.49 MB · [Release notes and checksums](https://github.com/ShawnColee/rust-and-regicide/releases/tag/v1.0.0)
 
 ## How to play
 
@@ -31,7 +31,7 @@ No installer or Node.js installation is required. Gameplay works offline. The ap
 The Windows game ZIP has SHA-256:
 
 ```text
-4b55faf451f609b233e694f0ac8ffc3e70c1f9fc39f3e178ccf6236d21895e52
+85b57da91ec0cd648bff5487068a335f101107fcf5e12c9735b1a82e1ec95b10
 ```
 
 A checksum file is also provided with the release.
